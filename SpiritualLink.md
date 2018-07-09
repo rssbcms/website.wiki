@@ -16,7 +16,7 @@ Formatting for Spiritual Link articles is done with [Markdown](https://guides.gi
 * They would create an issue file (for downloading/printing) at yyyy-mm.html that links to each article's .md file and the toc.md file. 
 * The recommended way to create the above files is to make a copy of the previous month's files and change the date.
 * They would update the titles archive page at sltitles.html. Add the new article links to our Excel spreadsheet, sort by title, then copy and paste into the HTML file. 
-* On the first of the month they go live by changing the include file code on sprituallink.html to display the new table of contents page at yyyy-mm-toc.html. 
+* On the first of the month they go live by changing the include file code on sprituallink.html to display the new table of contents page at yyyy-mm-toc.md. 
 * They then close the ticket opened by the SL sevadars as completed.
 
 **Notes**
