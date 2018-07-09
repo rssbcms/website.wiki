@@ -2,7 +2,7 @@
 
 Formatting for Spiritual Link articles is done with [Markdown](https://guides.github.com/features/mastering-markdown/).
 
-**Spiritual Link Sevadars**
+**Spiritual Link Hub Sevadars**
 1. After the Dera approves an issue, the SL sevadars can preview their formatting at our Markdown [previewer](http://rssb.us/markdown.html) which includes a Markdown editor, instructions and a previewer that uses our website's style sheet. 
 1. The SL sevadar then email the issue Word file to the SL production team.
 
