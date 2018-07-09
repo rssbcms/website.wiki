@@ -3,9 +3,6 @@
 We use the following technologies:
 * We are using a [Jamstack](https://jamstack.org/best-practices/) tech stack. This lets us use the best available technologies in the simplest possible manner.
 * Our mobile style sheet is [Bootstrap](https://getbootstrap.com/docs/4.0/getting-started/introduction/).
-* Formatting for Spiritual Link articles is done with [Markdown](https://guides.github.com/features/mastering-markdown/). The SL sevadars can code and preview formatting at http://rssb.us/markdown.html which includes a Markdown editor, instructions and a previewer that uses the website's style sheet. They then upload, drag and drop or copy and paste the .md files into our [Website](https://github.com/rssbcms/website/sl) depository. File names would be in the format: yyyy-mm-##.md where ## is the article number. They could also edit articles there. They would create a table of contents page at yyyy-mm-toc.md. 
-* The web team would create a file for each article in the format yyyy-mm-##.html with a link to the article and TOC .md file and add the RSSB and Spiritual link header and footer codes. They would create an issue file (for downloading/printing) at yyyy-mm.html that links to each article .md file and the toc.md file. They would update the titles archive page at sltitles.html. On the first of the month we go live by changing the include file code on sprituallink.html to display the new table of contents page at yyyy-mm-toc.html. 
-* To format in Markdown offline, see [cheatsheet](https://beegit.com/markdown-cheat-sheet) or use a free [desktop](https://www.slant.co/topics/1852/~markdown-editors-for-windows) program.
 * Our Content Management System, Wiki, Project and Issue Tracking is at [Github](https://github.com/rssbcms/website) See [documentation](https://guides.github.com/). When you receive a request to create/change a page, please create an issue ticket and attach all files (.doc, .md, .jpg) received.
 * Any sevadar who needs access to our CMS needs to first create a personal free github account. Someone with admin privileges then [authorizes](https://github.com/rssbcms/website/settings/collaboration) them as a collaborator.
 * Our static website generator is [Jekyll](https://jekyllrb.com/docs/home/). Jekyll is built into Github. It generates HTML from our .md files and adds headers and footers to our HTML files.
@@ -26,5 +23,6 @@ gem 'jekyll', '~> 3.8.2'
 * We host our [book store](http://scienceofthesoul.org/) at [Volution](http://volution.com).
 * We host our satsanghar maps at [Google](https://www.google.com/maps/about/mymaps/).
 * We host our DNS with our domain registrar [One & One](https://www.1and1.com/login).
+* For information specific to Spiritual Link see [SL production](https://github.com/rssbcms/website/wiki/SpiritualLink).
 
 
