@@ -28,5 +28,6 @@ See:
 * Markdown [cheatsheet](https://beegit.com/markdown-cheat-sheet)
 * Free Markdown [desktop](https://www.slant.co/topics/1852/~markdown-editors-for-windows) editors.
 * Spiritual Link see [production instructions](https://github.com/rssbcms/website/wiki/SpiritualLink).
+1. See also our website [style sheet](https://github.com/rssbcms/website/wiki/Style).
 
 
