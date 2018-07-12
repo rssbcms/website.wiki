@@ -12,7 +12,7 @@
 
 **Website Sevadars**
 1. The web sevadars will create a file for each article in the format yyyy-mm-##.html with a link to the article and Contents .md file and add the RSSB and Spiritual link header and footer codes. 
-1. They will not change files uploaded by the SL sevadars. Let the SL sevadars make any required changes to their articles after getting Dera approval.
+1. They will not change files uploaded by the SL sevadars. Let the SL sevadars make any required changes to their articles after getting Dera approval. (The system tracks who made each change.)
 1. They will create an issue file (for downloading/printing) at yyyy-mm.html that links to each article's .md file and the toc.md file. 
 1. The recommended way to create the above files is to make a copy of the previous month's files and change the date.
 1. They will update the titles archive page at sltitles.html by adding the new article links to our Excel spreadsheet, sort by title, then copy and paste into the HTML file. 
