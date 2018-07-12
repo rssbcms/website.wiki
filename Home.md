@@ -23,11 +23,7 @@ gem 'jekyll', '~> 3.8.2'
 1. We host our [book store](http://scienceofthesoul.org/) at [Volution](http://volution.com).
 1. We host our satsanghar maps at [Google](https://www.google.com/maps/about/mymaps/).
 1. We host our DNS with our domain registrar [One & One](https://www.1and1.com/login).
-1. Formatting for Spiritual Link articles is done with [Markdown](https://guides.github.com/features/mastering-markdown/). 
-See:
-* Markdown [cheatsheet](https://beegit.com/markdown-cheat-sheet)
-* Free Markdown [desktop](https://www.slant.co/topics/1852/~markdown-editors-for-windows) editors.
-* Spiritual Link see [production instructions](https://github.com/rssbcms/website/wiki/SpiritualLink).
-1. See also our website [style sheet](https://github.com/rssbcms/website/wiki/Style).
+1. Formatting for Spiritual Link articles is done with [Markdown](https://guides.github.com/features/mastering-markdown/). See [production instructions](https://github.com/rssbcms/website/wiki/SpiritualLink). See also Markdown [cheatsheet](https://beegit.com/markdown-cheat-sheet); Free Markdown [desktop](https://www.slant.co/topics/1852/~markdown-editors-for-windows) editors.
+1. Our website [style sheet](https://github.com/rssbcms/website/wiki/Style).
 
 
