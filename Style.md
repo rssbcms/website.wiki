@@ -52,3 +52,7 @@
 1. End each file with our footer code
 1. When creating a new file, save it as UTF-8 character set.
 1. Store original copies of everything the Dera sends by attaching them to the ticket you create. They may request those back for proof reading.
+
+**Web Page notes**
+1. Shabads: When you receive new shabads, add them to the Newly Added Shabads section in alphabetic order and make the heading black. Also, add them to the Collection 2 section in alphabetical order. You can do that by adding them to our Shabads spreadsheet, sorting by shabad title, then pasting the links onto the web page. After three months remove the shabads from this section and make the heading light gray with "Coming soon..." in the card body.
+1. Satsang Schedules: When you receive a new schedule from the Dera, turn it into a JPG and over-write the JPG it is replacing. This allows the schedule to display a maximum size on all devices. It also avoid retyping which we are not allowed to do. Also, upload a PDF copy of the schedule, over-writing the PDF it replaces.
